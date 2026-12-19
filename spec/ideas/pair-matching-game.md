@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Implemented
 ---
 
@@ -58,3 +58,6 @@ One full Pair-Matching game played to completion, in each of the three modes, th
 ## Open Questions
 
 - Should Pair Matching participate in the shared game-coins economy (as GreedGame and Bidding Tic-Tac-Toe do)? It currently does not, and this Idea's "Not Doing" section treats that as undecided rather than ruled out. This is a portfolio/product-economics decision that spans more than one downstream Feature, so it is tracked here rather than under a single Feature's Open Questions.
+
+---
+*This document follows the https://specscore.org/idea-specification*

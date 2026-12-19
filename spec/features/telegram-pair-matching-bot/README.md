@@ -1,11 +1,11 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
 # Feature: Telegram Pair-Matching bot (Solo, vs Bot, vs Humans)
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/telegram-pair-matching-bot?op=explore) | [Edit](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/telegram-pair-matching-bot?op=edit) | [Ask question](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/telegram-pair-matching-bot?op=ask) | [Request change](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/telegram-pair-matching-bot?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/telegram-pair-matching-bot?op=explore) | [Edit](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/telegram-pair-matching-bot?op=edit) | [Ask question](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/telegram-pair-matching-bot?op=ask) | [Request change](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/telegram-pair-matching-bot?op=request-change) |
 **Status:** Stable
 **Source Ideas:** pair-matching-game
 
@@ -27,7 +27,7 @@ composition (vs Bot, vs Humans) rather than re-implementing any of it. The
 bot-command surface (`sneat-co/sneat-bots`) and its host wiring
 (`sneat-co/sneat-go`) are shipped and in production for all three modes;
 this Feature specifies the contract they implement. This document follows
-the [SpecScore feature specification](https://specscore.md/feature-specification).
+the [SpecScore feature specification](https://specscore.org/feature-specification).
 
 ## Problem
 
@@ -757,4 +757,4 @@ storage, abandoned-lobby expiry, a bot joining a multi-human game) and this
 repo's `spec/ideas/pair-matching-game.md` (the shared game-coins economy).
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

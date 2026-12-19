@@ -1,11 +1,11 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
 # Feature: Pair Matching rules engine
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-rules?op=explore) | [Edit](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-rules?op=edit) | [Ask question](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-rules?op=ask) | [Request change](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-rules?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-rules?op=explore) | [Edit](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-rules?op=edit) | [Ask question](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-rules?op=ask) | [Request change](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-rules?op=request-change) |
 **Status:** Stable
 **Source Ideas:** pair-matching-game
 
@@ -29,7 +29,7 @@ this same mechanic, plus the board-layout secrecy and the Solo callback-data
 codec that make Solo possible at all, defined exactly once so no consuming
 layer — this repo's own `pairsession`, or the out-of-repo bot wiring — has to
 re-derive or duplicate it. This document follows the
-[SpecScore feature specification](https://specscore.md/feature-specification).
+[SpecScore feature specification](https://specscore.org/feature-specification).
 
 ## Behavior
 
@@ -538,4 +538,4 @@ joining a multi-human game) and this repo's `spec/ideas/pair-matching-game.md`
 (the shared game-coins economy).
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
