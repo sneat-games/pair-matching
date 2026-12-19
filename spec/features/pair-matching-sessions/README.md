@@ -1,11 +1,11 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Stable
 ---
 
 # Feature: Pair Matching stored-mode sessions
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-sessions?op=explore) | [Edit](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-sessions?op=edit) | [Ask question](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-sessions?op=ask) | [Request change](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-sessions?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-sessions?op=explore) | [Edit](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-sessions?op=edit) | [Ask question](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-sessions?op=ask) | [Request change](https://specscore.studio/app/github.com/sneat-games/pair-matching/spec/features/pair-matching-sessions?op=request-change) |
 **Status:** Stable
 **Source Ideas:** pair-matching-game
 
@@ -31,7 +31,7 @@ instance of that same pattern: it owns everything a stored game needs beyond
 the pure rules — the record shape, the namespace, the create/join/start/flip
 lifecycle, driving the bot one tick at a time, and the anchored-message
 bookkeeping a bot's render layer relies on. This document follows the
-[SpecScore feature specification](https://specscore.md/feature-specification).
+[SpecScore feature specification](https://specscore.org/feature-specification).
 
 ## Behavior
 
@@ -475,4 +475,4 @@ seat
   `ModeVsHumans`, and there is no path to add one after creation.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
